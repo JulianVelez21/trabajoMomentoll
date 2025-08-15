@@ -1,0 +1,88 @@
+/* ===== Estilos generales ===== */
+body {
+  background: linear-gradient(to right, #fff3e0, #f8f9fa);  /* naranja muy suave a gris */
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ===== Título ===== */
+h1 {
+  margin: 30px 0;
+  font-weight: bold;
+  color: #ff6f00;   /* naranja fuerte */
+  text-align: center;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+}
+
+/* ===== Formulario ===== */
+form {
+  background: #ffffff;
+  border: 1px solid #ffe0b2;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Labels */
+form label {
+  color: #ff6f00;  /* naranja */
+  font-weight: 600;
+}
+
+/* ===== Inputs y selects ===== */
+input, select {
+  border-radius: 6px !important;
+  border: 1px solid #ffc107;  /* amarillo-naranja */
+  transition: 0.2s;
+}
+input:focus, select:focus {
+  border-color: #ff9800;
+  box-shadow: 0 0 6px rgba(255,152,0,0.6);
+}
+
+/* ===== Buscador ===== */
+#buscador {
+  border-radius: 20px;
+  padding-left: 15px;
+  border: 1px solid #ffc107;
+  box-shadow: 0 2px 6px rgba(255,152,0,0.3);
+}
+
+/* ===== Botones ===== */
+.btn {
+  border-radius: 20px;
+  padding: 6px 16px;
+  transition: 0.2s;
+}
+.btn:hover {
+  transform: scale(1.05);
+}
+.btn-primary {
+  background-color: #ff6f00;
+  border: none;
+}
+.btn-primary:hover {
+  background-color: #e65100;
+}
+.btn-success {
+  background-color: #ffa000;
+  border: none;
+}
+.btn-success:hover {
+  background-color: #ef6c00;
+}
+
+/* ===== Tabla ===== */
+table {
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  margin-top: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+thead {
+  background-color: #ff6f00;  /* naranja */
+  color: white;
+}
+th, td {
+  vertical-align: middle;
+}
